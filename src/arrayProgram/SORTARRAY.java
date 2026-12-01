@@ -12,7 +12,7 @@ public class SORTARRAY {
 				int temp=a[i];
 				a[i]=a[i+1];
 				a[i+1]=temp;
-				i=-1;
+				i--;
 			}
 		}System.out.println(Arrays.toString(a));
 	}

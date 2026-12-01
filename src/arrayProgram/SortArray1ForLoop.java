@@ -16,7 +16,7 @@ public class SortArray1ForLoop {
 				int temp = a[i];
 				a[i] = a[i + 1];
 				a[i + 1] = temp;
-				i=-1;
+				i--;
 			}
 
 		}System.out.print("After sorting array:  "+Arrays.toString(a));

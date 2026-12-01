@@ -6,7 +6,7 @@ public class BinarySearch {
 		int a[]= {1,3,5,7,8,9,13,20,93,203};
 		int start=0;
 		int end=a.length-1;		
-		int target=209;	
+		int target=203;	
 		boolean flag=false;
 		while(start<=end)
 		{

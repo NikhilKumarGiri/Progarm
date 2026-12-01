@@ -2,7 +2,7 @@ package arrayProgram;
 
 public class GreatestInArray {
 	public static void main(String[] args) {
-		int a[]= {1,2,3,6,9,0,10,11};
+		int a[]= {1,2,3,6,9,0,10,11,-98};
 		int largest= a[0];
 		for(int i=0;i<a.length;i++)
 		{

@@ -12,7 +12,7 @@ public class MissingNumber {
 				}
 			}
 			if (!present) {
-				System.out.println(a);
+				System.out.print(a+" ");
 			}
 		}
 	}
