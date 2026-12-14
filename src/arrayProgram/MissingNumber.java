@@ -18,7 +18,7 @@ public class MissingNumber {
 	}
 
 	public static void main(String[] args) {
-		int[] num = { 1, 2, 7, 9 };
+		int[] num = { 6,1, 2, 7, 9 };
 		number(num);
 
 	}

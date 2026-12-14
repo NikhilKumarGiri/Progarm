@@ -1,7 +1,6 @@
 package arrayProgram_medium;
 
 import java.util.HashSet;
-import java.util.Set;
 
 //25. Find elements present in the 2nd array but not the 1st.
 

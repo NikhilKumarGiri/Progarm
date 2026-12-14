@@ -1,4 +1,4 @@
-		package stringProgram;
+package stringProgram;
 
 import java.util.Arrays;
 

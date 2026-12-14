@@ -1,6 +1,6 @@
 package stringProgram;
 
-public class Prats {
+public class AddingSumIntFromString {
 
 	public static void main(String[] args) {
 		String s="12416#@%1abc";

@@ -3,7 +3,7 @@ package stringProgram;
 public class FirstNonRepeatingChar {
 
 	public static void main(String[] args) {
-		String s="nikhil";
+		String s="nnikhil";
 		//s.indexOf(c) = 1st index of the character 
 		//and s.lastIndexOf(c) last index of char 
 		//if both are equal the char is occur only once
